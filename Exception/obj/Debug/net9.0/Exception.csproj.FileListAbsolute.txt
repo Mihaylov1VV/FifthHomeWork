@@ -1,0 +1,14 @@
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.GeneratedMSBuildEditorConfig.editorconfig
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.AssemblyInfoInputs.cache
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.AssemblyInfo.cs
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.csproj.CoreCompileInputs.cache
+E:\CSharp\FifthHomeWork\Exception\bin\Debug\net9.0\Exception.exe
+E:\CSharp\FifthHomeWork\Exception\bin\Debug\net9.0\Exception.deps.json
+E:\CSharp\FifthHomeWork\Exception\bin\Debug\net9.0\Exception.runtimeconfig.json
+E:\CSharp\FifthHomeWork\Exception\bin\Debug\net9.0\Exception.dll
+E:\CSharp\FifthHomeWork\Exception\bin\Debug\net9.0\Exception.pdb
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.dll
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\refint\Exception.dll
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.pdb
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\Exception.genruntimeconfig.cache
+E:\CSharp\FifthHomeWork\Exception\obj\Debug\net9.0\ref\Exception.dll
